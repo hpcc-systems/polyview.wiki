@@ -45,3 +45,7 @@ All custom elements can be found in **polyview/client/src/elements** directory
 	</script>
 </dom-module>
 ```
+
+### Component Structure
+
+[[images/dashboard_components.png]]
