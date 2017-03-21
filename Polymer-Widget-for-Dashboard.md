@@ -1,7 +1,13 @@
+Below is a definition of a custom polymer component for creating dashboard. The main component **poly-widget** has 2 other components *poly-header* and *poly-chart*.<br/>
+**poly-header** component renders the header for the widget<br/>
+**poly-widget** component renders the google-chart and is responsible for handling the call to ROXIE services.<br/>
+
+All custom elements can be found in **polyview/client/src/elements** directory
+
+### poly-widget.html
 ```
 <link rel="import" href="poly-chart.html">
 <link rel="import" href="poly-header.html">
-
 
 <dom-module id="poly-widget">
 	<template>
@@ -39,7 +45,3 @@
 	</script>
 </dom-module>
 ```
-
-The above is a definition of a custom polymer component for creating dashboard. The main component **poly-widget** has 2 other components *poly-header* and *poly-chart*.<br/>
-**poly-header** component renders the header for the widget<br/>
-**poly-widget** component renders the google-chart and is responsible for handling the call to ROXIE services.<br/>
