@@ -113,7 +113,6 @@ Below is the sample JSON tempalte that creates 4 individual widgets. In the belo
 		}]
 	}]
 }
-
 ```
 
 ## JSON property definition
