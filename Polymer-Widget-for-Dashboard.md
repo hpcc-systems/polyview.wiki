@@ -15,11 +15,11 @@
 		<div class="widgetHolderDiv">
 			<poly-header title={{title}}></poly-header>
 			<poly-chart id={{id}}
-						type={{type}}
-	               		url={{url}}
-	               		options={{options}}
-	               		fields={{fields}}
-	               		inputparams={{inputparams}}>
+				    type={{type}}
+	               		    url={{url}}
+	               		    options={{options}}
+	               		    fields={{fields}}
+	               		    inputparams={{inputparams}}>
 	    	</poly-chart>
     	</div>
 	</template>
